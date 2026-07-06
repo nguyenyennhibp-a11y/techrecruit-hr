@@ -1,0 +1,13 @@
+# Credentials
+credentials.json
+
+# Local data
+local_candidates_data.csv
+*.xlsx
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit secrets
+.streamlit/
